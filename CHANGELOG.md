@@ -11,7 +11,7 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ### Added
 
 - 6 in-house templates, `lib` marked 自制: category 视频封面 (封面T1–封面T5: gruvbox data card, Catppuccin cartoon lettering, dark-green causal infographic, Tokyo Night lab illustration, Solarized 3D checklist) and 技术图表 (流程T9 generation flowchart). Prompts are model-agnostic with quoted-literal labels; thumbnails are local sample renders.
-- Validated on four local image models (H3-Image, Qwen-Image-2.1, Ming-Design, Ideogram 4.6, 36 renders, seed 7): cover/flow templates pass verbatim-text checks on all four; known weak spots noted per template in tags — dense small CJK text is unreliable on non-H3 engines.
+- Validated on four local image models (H3-Image, Qwen-Image-2.1, Ming-Design, Ideogram 4.6; 36 renders, seed 7): large-label text passes verbatim checks on all four engines; dense small CJK text (subtitles, terminal lines) stays unreliable on non-H3 engines, keep those slots short or empty when switching models.
 
 ## [0.1.1] - 2026-11-22
 

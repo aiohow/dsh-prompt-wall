@@ -1,7 +1,8 @@
 # Upstream Sources & Attribution
 
-This project distributes prompt templates from nine public GitHub repositories
-(1077 entries). A tenth repository was collected but is not redistributed
+This project distributes prompt templates from ten public GitHub repositories
+(1077 upstream entries), plus 6 in-house entries derived from an eleventh
+repository (库11, see below). A tenth repository was collected but is not redistributed
 because its claimed license file is missing; see the 库2 row below.
 All upstream license texts are archived under [`licenses/upstream/`](licenses/upstream/).
 
@@ -17,6 +18,7 @@ All upstream license texts are archived under [`licenses/upstream/`](licenses/up
 | 库8 | [ZeroLu/awesome-nanobanana-pro](https://github.com/ZeroLu/awesome-nanobanana-pro) | MIT | 36 entries | [MIT](licenses/upstream/lib8-zerolu-nanobanana-pro-MIT.txt) |
 | 库9 | [ZeroLu/awesome-gpt-image](https://github.com/ZeroLu/awesome-gpt-image) | MIT | 11 entries | [MIT](licenses/upstream/lib9-zerolu-gpt-image-MIT.txt) |
 | 库10 | [Evolink-AI/awesome-gpt-image-2-API-Prompts](https://github.com/Evolink-AI/awesome-gpt-image-2-API-Prompts) | CC0 1.0 | 507 entries | [CC0](licenses/upstream/lib10-evolink-CC0.txt) |
+| 库11 | [pixb/moss-image-diagram-skill](https://github.com/pixb/moss-image-diagram-skill) | MIT (declared in README; no standalone LICENSE file at the cloned commit) | 6 entries (in-house derivatives, `lib` marked 自制) | [upstream notice](licenses/upstream/lib11-pixb-ATTRIBUTION.md) |
 
 ## Attribution notices
 
@@ -28,6 +30,10 @@ All upstream license texts are archived under [`licenses/upstream/`](licenses/up
   notices above are retained as required.
 - **Apache-2.0 material** (库7): the license text is retained; modified files are
   noted here rather than per-file headers.
+- **MIT material, in-house derivatives** (库11): 6 entries written by us as
+  adaptations of upstream prompt scaffolds; the per-entry derivation map and
+  the retained MIT notice are in
+  [lib11-pixb-ATTRIBUTION.md](licenses/upstream/lib11-pixb-ATTRIBUTION.md).
 - **CC0 material** (库10): dedicated to public domain, no conditions.
 
 ## Sample images

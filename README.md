@@ -39,7 +39,7 @@
 
 ### 数据与许可
 
-`data/entries.json`——1083 条：1077 条汇编自九个公开上游仓库，6 条自制（分类「视频封面」5 条 + 「技术图表」1 条，经四模型通用性矩阵实测，lib 标「自制」）。每条带来源库、分类、标签、提示词形态和缩略图；上游条目缩略图是上游示例图缩小后的预览，自制条目缩略图是本地实测样图。
+`data/entries.json`——1083 条：1077 条汇编自九个公开上游仓库，6 条自制（分类「视频封面」5 条 + 「技术图表」1 条，经四模型通用性矩阵实测，lib 标「自制」；系上游提示词脚手架的改写派生，署名见 UPSTREAMS.md 库11）。每条带来源库、分类、标签、提示词形态和缩略图；上游条目缩略图是上游示例图缩小后的预览，自制条目缩略图是本地实测样图。
 
 **许可**：插件代码是 MIT（见 `LICENSE`）。提示词数据和缩略图**不是** MIT——它们各自保留上游许可（MIT / Apache-2.0 / CC BY 4.0 / CC0 / 按仓库署名要求），逐源条款和署名文本在 [`UPSTREAMS.md`](UPSTREAMS.md) 与 [`licenses/upstream/`](licenses/upstream/)。有一个上游（lib2）声称 MIT 但 LICENSE 文件 404，其条目未随本仓库分发。
 
@@ -106,7 +106,7 @@ Templates come in three shapes: plain text, `{argument}` placeholders, and struc
 
 ### Data
 
-`data/entries.json` — 1083 entries: 1077 compiled from nine public upstream repositories plus 6 in-house templates (5 video covers + 1 technical flowchart, validated across four local image models; `lib` marked 自制). Each entry carries its source `lib`, category, tags, prompt shape, and thumbnail. Upstream thumbnails are downscaled previews of the upstream example images; in-house thumbnails are locally generated sample renders.
+`data/entries.json` — 1083 entries: 1077 compiled from nine public upstream repositories plus 6 in-house templates (5 video covers + 1 technical flowchart, validated across four local image models; `lib` marked 自制; written as adaptations of upstream prompt scaffolds, attribution in UPSTREAMS.md 库11). Each entry carries its source `lib`, category, tags, prompt shape, and thumbnail. Upstream thumbnails are downscaled previews of the upstream example images; in-house thumbnails are locally generated sample renders.
 
 **Licensing**: the plugin code is MIT (see `LICENSE`). The prompt data and thumbnails are **not** MIT — they remain under their respective upstream licenses (MIT / Apache-2.0 / CC BY 4.0 / CC0 / per-repo attribution). See [`UPSTREAMS.md`](UPSTREAMS.md) and [`licenses/upstream/`](licenses/upstream/) for the per-source terms and attribution notices. One upstream (lib2) claims MIT but its LICENSE file 404s, so its entries are not distributed here.
 
