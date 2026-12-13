@@ -1,7 +1,7 @@
 /**
  * dsh-prompt-wall — image-prompt template wall, host half.
  *
- * Ships the curated 1077-entry prompt gallery (data/entries.json + data/thumb/)
+ * Ships the curated 1083-entry prompt gallery (data/entries.json + data/thumb/)
  * inside the bundle and exposes it two ways:
  *   - agent tools `prompt_wall` (search/get/categories) and
  *     `prompt_wall_adapt` (normalize + target-adapt one template's prompt);
@@ -276,7 +276,7 @@ function publicEntry(e, favs) {
 export const inject = ["tools", "systemPrompt"];
 
 const PROMPT_TEXT = [
-  "生图模板选片墙（prompt-wall）已装载：1077 条例图生图提示词模板，工具 prompt_wall 检索（search/get/categories），prompt_wall_adapt 按目标模型出适配提示词（qwen-image/h3-image 提取画面描述，gpt-image 保留结构化 JSON，generic 纯文本兜底）。",
+  "生图模板选片墙（prompt-wall）已装载：1083 条例图生图提示词模板，工具 prompt_wall 检索（search/get/categories），prompt_wall_adapt 按目标模型出适配提示词（qwen-image/h3-image 提取画面描述，gpt-image 保留结构化 JSON，generic 纯文本兜底）。",
   "用户要\"找个 XX 风格的模板/提示词\"时优先用 prompt_wall 检索而不是凭记忆编；出图前用 prompt_wall_adapt 拿干净提示词，JSON 规格模板严禁整坨直喂文本渲染型模型（会画成文字墙）。",
 ].join("\n");
 
@@ -376,7 +376,7 @@ export function apply(ctx, config) {
     {
       name: "prompt_wall",
       description:
-        "Search the local image-prompt template wall (生图模板选片墙, 1077 curated templates with reference images). Actions: search (q keywords, cat category name, fav=true favorites only, limit/offset), get (code — returns full prompt + {argument} slots), categories (name + count list). Use before answering requests for image-generation prompts or style references.",
+        "Search the local image-prompt template wall (生图模板选片墙, 1083 curated templates with reference images). Actions: search (q keywords, cat category name, fav=true favorites only, limit/offset), get (code — returns full prompt + {argument} slots), categories (name + count list). Use before answering requests for image-generation prompts or style references.",
       parameters: {
         type: "object",
         additionalProperties: false,

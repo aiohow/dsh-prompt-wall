@@ -18543,5 +18543,113 @@
   ],
   "w": 400,
   "h": 400
+ },
+ {
+  "code": "封面T1",
+  "lib": "自制",
+  "cat": "cover",
+  "catcn": "视频封面",
+  "title": "gruvbox 暖纸数据卡封面",
+  "img": "img/cover-t1-gruvbox-data-card.png",
+  "remote": "",
+  "prompt": "A finished 16:9 landscape tech-video cover poster, modern flat-vector editorial style with crisp hard edges, warm paper background.\n\nBackground is one single solid warm cream colour #FBF1C7 filling the entire canvas corner to corner, no scenery, no checkerboard, no transparency pattern. A thick dark ink vertical bar runs along the far left edge.\n\nAt the top left, the exact title \"本地生图\" in large bold dark ink sans-serif. Directly below it, the exact subtitle \"零出网 · 模板直出\" in medium forest-green monospace.\n\nThe lower two-thirds splits into two halves.\n\nLEFT HALF: a large clean flat-vector illustration of a compact desktop computer ejecting a printed photo from a front slot, dark ink outlines with cream fill and forest-green accents. One bold forest-green arrow labeled exactly \"提示词\" flows into the machine, and a short trail of small green squares leaves it labeled exactly \"PNG\". A small flat-vector spark icon sits beside the machine, decoration only, no letters, no digits.\n\nRIGHT HALF: two stacked rounded data cards with thin soft-brown outlines and cream fill. Top card: forest-green accent strip, exact label \"路线\" and exact text \"本地直出\". Bottom card: orange accent strip, exact label \"配色\" and exact text \"七槽位\". A small flat-vector star icon sits beside the bottom card label, decoration only, no letters and no digits.\n\nStrict palette only: warm cream #FBF1C7, light cream #F2E5BC, soft brown #D5C4A1, dark ink #282828, forest green #427B58, orange #D65D0E, amber #B57614. No extra colours, no watermark.\n\nAll labels must be written exactly as quoted. No other text, no watermark.",
+  "tags": [
+   "封面",
+   "视频封面",
+   "gruvbox",
+   "数据卡"
+  ],
+  "w": 1920,
+  "h": 1088
+ },
+ {
+  "code": "封面T2",
+  "lib": "自制",
+  "cat": "cover",
+  "catcn": "视频封面",
+  "title": "Catppuccin 卡通渐变字封面",
+  "img": "img/cover-t2-catppuccin-cartoon.png",
+  "remote": "",
+  "prompt": "A finished 16:9 landscape tech-video thumbnail poster, bold playful cartoon style with thick black outlines, glossy gradients and soft drop shadows, crisp hard edges, bright and cheerful.\n\nBackground fills the entire canvas corner to corner: a deep #1E1E2E field with wide flowing ribbon waves in #313244 and #181825 sweeping diagonally from lower-left to upper-right, thin #F9E2AF curved swoosh lines arcing behind the title, and fine halftone dot patterns in two opposite corners, no checkerboard, no transparency pattern, no scenery.\n\nNear the top center-left sits a compact silver mini desktop computer with a dark circular power button and a row of ports on its side, tilted slightly. Near the top center-right sits a black graphics card with two cooling fans and a mint-green logo sticker, tilted slightly, with two short #F9E2AF comic spark strokes radiating above it.\n\nDominating the center, the exact headline text \"AI 生图\" in huge chunky rounded bubbly 3D cartoon letters, a #CBA6F7 to #89DCEB vertical gradient fill, thick white inner outline and thick black outer outline, a distinct soft #11111B drop shadow offset down-right, the letters arched slightly upward and occupying about two thirds of the canvas width.\n\nDirectly beneath the headline, a jagged hand-painted layered #FAB387 to #F9E2AF brush-stroke banner with rough torn edges carries the exact text \"模板实测\" in large bold white characters with thick black outlines.\n\nAt the bottom, two small side-by-side rounded pill badges resting on the brush stroke: the left pill filled with a #A6E3A1 to #89DCEB gradient carries the exact text \"本地\" in white bold letters; the right pill filled with a #F38BA8 to #CBA6F7 gradient carries the exact text \"16:9\" in white bold letters. Both pills have thick white outlines and thin black inner outlines.\n\nSmall decorative #F9E2AF five-pointed stars and short comic motion-line sparks are scattered near the upper-left, upper-right and lower-left corners.\n\nAll labels must be written exactly as quoted. No other text, no watermark.",
+  "tags": [
+   "封面",
+   "视频封面",
+   "Catppuccin",
+   "卡通渐变字"
+  ],
+  "w": 1920,
+  "h": 1088
+ },
+ {
+  "code": "封面T3",
+  "lib": "自制",
+  "cat": "cover",
+  "catcn": "视频封面",
+  "title": "墨绿因果信息图封面",
+  "img": "img/cover-t3-green-infographic.png",
+  "remote": "",
+  "prompt": "A finished flat-vector causal infographic poster, 16:9 landscape, crisp hard edges, thick pale-blue outlines, orange and purple accents, no gradients, no 3D rendering, no scenery, no watermark.\n\nOne single solid dark-green #427B58 field fills the entire canvas corner to corner, no checkerboard, no transparency pattern.\n\nAt the top center, the exact title \"本地生图流水线\" in large bold white sans-serif. Directly below it, the exact subtitle \"五段闭环 · 零云端\" in smaller pale-blue monospace.\n\nThe composition reads left to right. On the left, a flat-vector terminal window with a pale-blue outline carries exactly one line of bright monospace text reading \"prompt.txt\" on its first line, everything below it empty dark space with no other text, no prompt symbols, no cursor marks; a white speech bubble above the window contains a question mark. To its right, a large circular gear ring, thick orange #FAB387 and purple #CBA6F7 with interlocking gears inside, labeled exactly \"生图引擎\" above it; a small flat-vector chip icon sits inside the ring, decoration only, no letters and no digits.\n\nBelow the ring on the lower left, two small grey gears with a snapped chain are labeled exactly \"无网络依赖\". A small seated person in a blue top raising one hand sits above the ring with a white speech bubble containing a branching arrow, labeled exactly \"提示词\" below.\n\nThe ring feeds a tall vertical transparent pipeline tube filled with colorful small circles and squares, labeled exactly \"多步采样\" above. To the right, a large flat-vector printer ejects a finished photo card, labeled exactly \"PNG + 提示词\" above and \"落盘\" below. A blue checkmark on a small flag beside it carries the exact text \"验收\". A white speech bubble containing a glowing yellow lightbulb floats at the upper right.\n\nThin pale-blue connector arrows follow the left-to-right flow. Strict palette only: dark green #427B58, pale blue #89DCEB, orange #FAB387, purple #CBA6F7, cream #F9E2AF, white. No extra colours, no watermark.\n\nAll labels must be written exactly as quoted. No other text, no watermark.",
+  "tags": [
+   "封面",
+   "视频封面",
+   "信息图",
+   "墨绿"
+  ],
+  "w": 1920,
+  "h": 1088
+ },
+ {
+  "code": "封面T4",
+  "lib": "自制",
+  "cat": "cover",
+  "catcn": "视频封面",
+  "title": "科技实验室设备插画封面",
+  "img": "img/cover-t4-tokyonight-lab.png",
+  "remote": "",
+  "prompt": "A finished 16:9 landscape flat-vector technical illustration, seen straight on, crisp hard edges, thin dark outlines, a cool navy palette with small pink, cyan and gold accents, no gradients, no photorealism, no 3D rendering, no scenery, no checkerboard, no transparency pattern, no watermark.\n\nBright laboratory interior with tall windows and faint shelving fills the background, deep navy #1A1B26 walls with #24283B panels.\n\nAt the top center, the exact title \"本地生图实验室\" in large bold pale-blue sans-serif lettering. Directly below it, the exact subtitle \"模板直出 · 零出网\" in smaller gold monospace lettering.\n\nA large fabrication printer with a gantry print head deposits a small glowing photo cube on a build platform at the center, with the short dark mark \"IMG\" on its top frame. Around it, articulated robotic arms: one on the left fires a thin pink laser at a small metal part, one on the right holds a circular optical lens above a glowing cyan grid platform. Two engineers in white lab coats work at the left and right; the right one faces a monitor showing dark code panels.\n\nA wide workbench spans the foreground with coiled cables and several filament spools. In the center foreground a dark control console has a wide status display showing exactly three lines of text, one full line each without wrapping: \"LOCAL RENDER - ZERO CLOUD\", \"State: Active\" and \"98.7%\", with no other text on the display, and four colored square buttons with captions \"TEXT\", \"LAYOUT\", \"SEED\" and \"EXPORT\".\n\nStrict palette only: deep navy #1A1B26, panel navy #24283B, pale blue #C0CAF5, cyan #7DC3E9, pink #F7768E, gold #E0AF68, purple #BB9AF7. No extra colours, no watermark.\n\nAll labels must be written exactly as quoted. No other text, no watermark.",
+  "tags": [
+   "封面",
+   "视频封面",
+   "Tokyo Night",
+   "实验室"
+  ],
+  "w": 1920,
+  "h": 1088
+ },
+ {
+  "code": "封面T5",
+  "lib": "自制",
+  "cat": "cover",
+  "catcn": "视频封面",
+  "title": "日蚀暗青 3D 卡通清单封面",
+  "img": "img/cover-t5-solarized-3d.png",
+  "remote": "",
+  "prompt": "A finished 16:9 landscape tech-video thumbnail poster. Bold playful 3D cartoon style with thick black outlines, glossy gradients and soft drop shadows, crisp hard edges, semi-realistic lighting. Deep teal editorial palette with electric cyan and red accents, cool night-signal tones.\n\nBackground fills the entire canvas corner to corner: a deep #002B36 field with wide flowing ribbon waves in #073642 and #001F27 sweeping diagonally from upper-left to lower-right, thin #2AA198 light streaks and curved swoosh lines arcing behind the title, fine halftone dot patterns in two opposite corners, no checkerboard, no transparency pattern, no scenery.\n\nDominating the center-left, the exact headline text \"LOCAL AI\" in huge bold slanted near-white #FDF6E3 3D letters with thick black outlines and a soft dark #00212B drop shadow.\n\nDirectly beneath the headline, a jagged hand-painted #CB4B16-toned brush-stroke banner with rough torn edges carries the exact text \"生图封面\" in large bold near-black characters with a thin white outline.\n\nNear the upper-right sits the main theme illustration: a braided cable curving from a small server box into a chunky plug with glowing contacts, three flat data-packet envelopes flying along the cable, and a small printer ejecting a photo. Each element is bold, simple and instantly readable at thumbnail size, drawn with thick black outlines and glossy highlights, grouped into one clean hero cluster that does not touch or cover any text.\n\nNear the lower-right sits a tilted realistic dark terminal window with a thin #2AA198 border and a title bar with three small round buttons. The window contains exactly one line of bright monospace text reading \"gen --local\" on its first line; everything below that line is empty dark space with no other text, no prompt symbols, no cursor marks, no slashes.\n\nAlong the right edge, four small rounded checklist pills stacked vertically, each with a #2AA198 circular checkmark on its side, carrying the exact short labels \"提示词\", \"配色\", \"种子\", \"验收\" in white bold characters.\n\nAlong the bottom-left, a row of four small flat theme icons: a plug, a data-packet envelope, a gear, and a photo card. They are decoration only, simple bold silhouettes with thick outlines, no letters, no digits.\n\nSmall decorative #B58900 five-pointed stars and short comic motion-line sparks scattered near the upper-left and lower-right corners.\n\nStrict palette only: #002B36, #073642, #FDF6E3, #2AA198, #CB4B16, #B58900, #268BD2. No extra colours, no watermark.\n\nAll labels must be written exactly as quoted. No other text, no watermark.",
+  "tags": [
+   "封面",
+   "视频封面",
+   "Solarized",
+   "3D清单"
+  ],
+  "w": 1920,
+  "h": 1088
+ },
+ {
+  "code": "流程T9",
+  "lib": "自制",
+  "cat": "chart",
+  "catcn": "技术图表",
+  "title": "生图流程图（垂直链+判断+重试回环）",
+  "img": "img/chart-t9-flow.png",
+  "remote": "",
+  "prompt": "A finished flat-vector generation flowchart, 16:9 landscape, modern minimal documentation style, crisp hard edges.\n\nOne single flat solid light-grey-blue field #F4F6F8 fills the entire canvas from corner to corner, no checkerboard, no transparency pattern.\n\nAt the top, the exact title \"生图流程\" in large dark slate-blue sans-serif.\n\nBelow the title, a vertical chain of shapes centered in the canvas: a blue rounded rectangle at the top containing the exact label \"提示词\", directly below it a teal rounded rectangle containing \"模板装配\", directly below it an amber rounded rectangle containing \"多步采样\", directly below it a diamond decision shape containing \"合格?\", below that a green rounded rectangle containing \"落盘\", and at the bottom right of the decision diamond a grey rounded rectangle containing \"重试\".\n\nA single arrow with a clear arrowhead points from 提示词 down into 模板装配. A single arrow points from 模板装配 down into 多步采样. A single arrow points from 多步采样 down into the 合格? diamond. From the 合格? diamond a single arrow labeled \"是\" points down into 落盘. From the 合格? diamond a single arrow labeled \"否\" points right then down into 重试. One thin arrow points from 重试 back up into 模板装配. Each arrowhead touches the edge of the target shape.\n\nNo other shapes, no extra arrows, no elements unrelated to the generation flow.\n\nStrict palette only: dark slate blue #34495E, teal #1F9D8F, orange #E6522C, violet #7C3AED, green #16A34A, amber #F2B230, white #FFFFFF, light grey-blue #F4F6F8. No gradients, no soft shadows, no 3D rendering, no perspective, no decorative background, no watermark.\n\nAll labels must be written exactly as quoted. No other text, no watermark, no gibberish text, no misspelled words, no random letters.",
+  "tags": [
+   "流程图",
+   "技术图表",
+   "信息图",
+   "钉字"
+  ],
+  "w": 1920,
+  "h": 1088
  }
 ]

@@ -6,13 +6,13 @@
 
 > **非官方声明**：本插件是社区独立开发的第三方工具，与 OpenAI、Google 或任何模型厂商无关联、未获背书；文中出现的 GPT、ChatGPT、Nano Banana 等名称均归其商标持有人所有。
 
-一个 DeepSeek Harness（DSH）插件：把 1077 条社区生图提示词模板做成侧栏里的**选片墙**——缩略图瀑布流、搜索、收藏，配两个 agent 工具（`prompt_wall` 检索、`prompt_wall_adapt` 按目标模型出适配提示词）。面板负责挑，聊天负责出图：点开一张模板，复制编号贴进对话说"用这个生图"，agent 取提示词、按你的生图模型改好格式再跑管线。
+一个 DeepSeek Harness（DSH）插件：把 1083 条生图提示词模板做成侧栏里的**选片墙**（1077 条社区上游 + 6 条自制实测模板）——缩略图瀑布流、搜索、收藏，配两个 agent 工具（`prompt_wall` 检索、`prompt_wall_adapt` 按目标模型出适配提示词）。面板负责挑，聊天负责出图：点开一张模板，复制编号贴进对话说"用这个生图"，agent 取提示词、按你的生图模型改好格式再跑管线。
 
 ![模板墙](assets/wall.jpg)
 
 ### 你会得到什么
 
-- **卡片墙**——瀑布流布局，缩略图按原图比例显示不裁切；顶栏吸顶，滚到 1077 条的哪里都够得着搜索和筛选。
+- **卡片墙**——瀑布流布局，缩略图按原图比例显示不裁切；顶栏吸顶，滚到 1083 条的哪里都够得着搜索和筛选。
 - **搜索与筛选**——关键词跨编号/标题/标签/分类，分类下拉，只看收藏开关。
 - **收藏**——点 ☆ 收藏，存在本机，不出机器。
 - **灵感模式**——一键随机抽 24 张，再点换一批；打开面板默认显示什么（全部/随机/收藏优先）在设置里选。
@@ -39,7 +39,7 @@
 
 ### 数据与许可
 
-`data/entries.json`——1077 条，汇编自九个公开上游仓库。每条带来源库、分类、标签、提示词形态和缩略图；缩略图是上游示例图缩小后的预览。
+`data/entries.json`——1083 条：1077 条汇编自九个公开上游仓库，6 条自制（分类「视频封面」5 条 + 「技术图表」1 条，经四模型通用性矩阵实测，lib 标「自制」）。每条带来源库、分类、标签、提示词形态和缩略图；上游条目缩略图是上游示例图缩小后的预览，自制条目缩略图是本地实测样图。
 
 **许可**：插件代码是 MIT（见 `LICENSE`）。提示词数据和缩略图**不是** MIT——它们各自保留上游许可（MIT / Apache-2.0 / CC BY 4.0 / CC0 / 按仓库署名要求），逐源条款和署名文本在 [`UPSTREAMS.md`](UPSTREAMS.md) 与 [`licenses/upstream/`](licenses/upstream/)。有一个上游（lib2）声称 MIT 但 LICENSE 文件 404，其条目未随本仓库分发。
 
@@ -73,13 +73,13 @@ node smoke-client.mjs   # 客户端：假 React 渲染、墙、收藏、帮助
 
 > **Unofficial**: an independent community project, not affiliated with or endorsed by OpenAI, Google, or any model vendor. GPT, ChatGPT, Nano Banana and other names are trademarks of their respective owners.
 
-A DeepSeek Harness (DSH) plugin: 1077 community image-generation prompt templates as a **prompt wall** in the sidebar — thumbnail waterfall, search, favorites — plus two agent tools (`prompt_wall` for retrieval, `prompt_wall_adapt` for per-model prompt adaptation). The panel is the picker, the chat does the generating: open a template, click its code, paste it into the conversation and say "make an image with this" — the agent fetches the prompt, reshapes it for your image model and runs your pipeline.
+A DeepSeek Harness (DSH) plugin: 1083 image-generation prompt templates (1077 community upstream + 6 in-house field-tested) as a **prompt wall** in the sidebar — thumbnail waterfall, search, favorites — plus two agent tools (`prompt_wall` for retrieval, `prompt_wall_adapt` for per-model prompt adaptation). The panel is the picker, the chat does the generating: open a template, click its code, paste it into the conversation and say "make an image with this" — the agent fetches the prompt, reshapes it for your image model and runs your pipeline.
 
 ![The wall](assets/wall.jpg)
 
 ### What you get
 
-- **Card wall** — masonry layout, native image ratios (no cropping), sticky top bar that stays reachable while you scroll all 1077 entries.
+- **Card wall** — masonry layout, native image ratios (no cropping), sticky top bar that stays reachable while you scroll all 1083 entries.
 - **Search & filter** — keyword search across code/title/tags/category, category dropdown, favorites-only toggle.
 - **Favorites** — star anything; stored locally, never leaves the machine.
 - **Inspire** — one click draws 24 random templates, click again for a new batch; choose the default view (everything / random / favorites first) in Settings.
@@ -106,7 +106,7 @@ Templates come in three shapes: plain text, `{argument}` placeholders, and struc
 
 ### Data
 
-`data/entries.json` — 1077 entries compiled from nine public upstream repositories. Each entry carries its source `lib`, category, tags, prompt shape, and thumbnail. Thumbnails are downscaled previews of the upstream example images.
+`data/entries.json` — 1083 entries: 1077 compiled from nine public upstream repositories plus 6 in-house templates (5 video covers + 1 technical flowchart, validated across four local image models; `lib` marked 自制). Each entry carries its source `lib`, category, tags, prompt shape, and thumbnail. Upstream thumbnails are downscaled previews of the upstream example images; in-house thumbnails are locally generated sample renders.
 
 **Licensing**: the plugin code is MIT (see `LICENSE`). The prompt data and thumbnails are **not** MIT — they remain under their respective upstream licenses (MIT / Apache-2.0 / CC BY 4.0 / CC0 / per-repo attribution). See [`UPSTREAMS.md`](UPSTREAMS.md) and [`licenses/upstream/`](licenses/upstream/) for the per-source terms and attribution notices. One upstream (lib2) claims MIT but its LICENSE file 404s, so its entries are not distributed here.
 
