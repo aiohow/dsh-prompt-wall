@@ -34,7 +34,7 @@ const adapt = tools.get('prompt_wall_adapt');
 
 // categories
 const cats = await wall.execute({ action: 'categories' });
-expect('categories total 1077', cats.total === 1077);
+expect('categories total 1084', cats.total === 1084);
 expect('categories non-empty', cats.categories.length >= 10);
 
 // search
@@ -52,7 +52,7 @@ const sh1p2 = await wall.execute({ action: 'search', shuffle: true, seed: 12345,
 expect('shuffle deterministic per seed', sh1a.items.map((i) => i.code).join() === sh1b.items.map((i) => i.code).join());
 expect('shuffle differs across seeds', sh1a.items.map((i) => i.code).join() !== sh2.items.map((i) => i.code).join());
 expect('shuffle paging has no overlap', !sh1a.items.some((i) => sh1p2.items.some((j) => j.code === i.code)));
-expect('shuffle covers full total', sh1a.total === 1077);
+expect('shuffle covers full total', sh1a.total === 1084);
 
 // get a JSON-spec entry and adapt per target (find one dynamically)
 const jsonEntry = (await wall.execute({ action: 'search', q: 'poster', limit: 100 })).items.find((i) => i.shape === 'json')?.code
@@ -112,7 +112,7 @@ expect('public entry carries w/h', one.w > 0 && one.h > 0 && (one.prompt || '').
 // random inspiration draw: distinct codes, within pool, flagged
 const rnd1 = await wall.execute({ action: 'search', random: true, limit: 24 });
 expect('random returns 24 flagged', rnd1.random === true && rnd1.items.length === 24 && new Set(rnd1.items.map((i) => i.code)).size === 24);
-expect('random total is full pool', rnd1.total === 1077);
+expect('random total is full pool', rnd1.total === 1084);
 const rnd2 = await wall.execute({ action: 'search', random: true, limit: 24 });
 expect('random varies across draws', JSON.stringify(rnd1.items.map((i) => i.code)) !== JSON.stringify(rnd2.items.map((i) => i.code)));
 const rcat = await wall.execute({ action: 'search', random: true, cat: '海报', limit: 10 });
