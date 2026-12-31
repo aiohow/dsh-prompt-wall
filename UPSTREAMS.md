@@ -1,7 +1,7 @@
 # Upstream Sources & Attribution
 
 This project distributes prompt templates from ten public GitHub repositories
-(1077 upstream entries), plus 6 in-house entries derived from an eleventh
+(1077 upstream entries), plus 7 in-house entries derived from an eleventh
 repository (库11, see below). A tenth repository was collected but is not redistributed
 because its claimed license file is missing; see the 库2 row below.
 All upstream license texts are archived under [`licenses/upstream/`](licenses/upstream/).

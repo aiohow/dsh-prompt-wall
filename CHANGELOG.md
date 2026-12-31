@@ -6,6 +6,20 @@ this project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+0.1.3：模板墙扩到 1084 条，新增「赛博霓虹电路字·UPDATE NOW」英文海报模板（含实测样图）。修了两处旧问题：更新文案错误处；`prompt_wall_adapt` 从结构化 JSON 提取画面描述时会丢掉字面标题，现在会把 `text` 字段原样带上。
+
+## [0.1.3] - 2026-12-31
+
+### Added
+
+- 自制模板 自制海报01: stylized single-line English neon-circuit poster (`UPDATE NOW`), with local sample thumbnail and wide letter spacing in cyan/magenta matching the base illustration.
+
+### Fixed
+
+- Stale entry count (1083) in `package.json`, `README.md`, `docs/DETAIL.md`, `locale/*.json`, `UPSTREAMS.md`, `index.js` and `smoke-host.mjs` now matches the bundled 1084 entries.
+- `prompt_wall_adapt` no longer drops literal `text` fields when extracting a scene description from a structured JSON spec; exact headline copy is appended for text-rendering targets.
+- Removed leftover gold color and duplicate palette entries from 自制海报01.
+
 ## [0.1.2] - 2026-12-13
 
 ### Added

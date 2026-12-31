@@ -77,30 +77,54 @@ function collectStrings(node, out) {
   if (node && typeof node === "object") { for (const v of Object.values(node)) collectStrings(v, out); }
 }
 
+/** Flatten a JSON spec into an ordered list of text nodes (key + string). */
+function collectFields(node, path, out) {
+  if (typeof node === "string") { out.push({ path, text: node.trim() }); return; }
+  if (Array.isArray(node)) {
+    node.forEach((v, i) => collectFields(v, `${path}[${i}]`, out));
+    return;
+  }
+  if (node && typeof node === "object") {
+    for (const [k, v] of Object.entries(node)) {
+      collectFields(v, path ? `${path}.${k}` : k, out);
+    }
+  }
+}
+
 /**
  * Extract the real scene description from a JSON structured spec.
  * Long strings only, spec-noise excluded, scene-keyword hits preferred.
+ * Preserve literal `text` fields so text-rendering targets do not lose the
+ * exact headline when the `desc` of that same element happens to be longer.
  */
 function extractScene(raw) {
   let data = null;
   try { data = JSON.parse(raw); } catch { data = null; }
-  let strings = [];
-  if (data !== null) collectStrings(data, strings);
+  let fields = [];
+  if (data !== null) collectFields(data, "", fields);
   else {
     const re = /"((?:[^"\\]|\\.){80,})"/g;
     let m;
-    while ((m = re.exec(raw))) strings.push(m[1]);
+    while ((m = re.exec(raw))) fields.push({ path: "", text: m[1] });
   }
-  strings = strings
-    .map((s) => s.trim())
-    .filter((s) => s.length >= 80)
-    .filter((s) => !s.startsWith("{INSERT"))
-    .filter((s) => (s.match(/\{/g) || []).length < 3);
-  if (!strings.length) return { text: raw.trim(), extracted: false };
-  const scored = strings.filter((s) => SCENE_RE.test(s));
-  const pool = scored.length ? scored : strings;
-  pool.sort((a, b) => b.length - a.length);
-  return { text: pool[0], extracted: true };
+  fields = fields
+    .filter((f) => f.text.length >= 80)
+    .filter((f) => !f.text.startsWith("{INSERT"))
+    .filter((f) => (f.text.match(/\{/g) || []).length < 3);
+  if (!fields.length) return { text: raw.trim(), extracted: false };
+  const scored = fields.filter((f) => SCENE_RE.test(f.text));
+  const pool = scored.length ? scored : fields;
+  pool.sort((a, b) => b.text.length - a.text.length);
+  const main = pool[0].text;
+  // Literal text elements are authoritative copy, not decoration.
+  const literals = fields
+    .filter((f) => /(^|\.|\])text$/.test(f.path) && f.text.length < 80 && f.text.length >= 1)
+    .map((f) => f.text);
+  const unique = [...new Set(literals)];
+  return {
+    text: unique.length ? `${main}\n\nExact lettering to render: ${unique.join(" / ")}` : main,
+    extracted: true
+  };
 }
 
 /**

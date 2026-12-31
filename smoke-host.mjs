@@ -67,6 +67,15 @@ if (jsonEntry) {
   expect('gpt-image keeps structured spec', ag.ok === true && /^\{/.test(ag.prompt));
 }
 
+// Regression: structured spec with a literal `text` headline must keep that
+// exact copy after adaptation for text-rendering targets, even when a longer
+// `desc` exists on the same element.
+const hero = await adapt.execute({ code: '自制海报01', target: 'qwen-image' });
+expect('hero template adapts ok', hero.ok === true);
+expect('hero literal text preserved', hero.prompt.includes('UPDATE NOW'));
+expect('hero has no Chinese', !/[\u4e00-\u9fff]/.test(hero.prompt));
+expect('hero no raw JSON', !/^\{[\s\S]*"\s*:/.test(hero.prompt));
+
 // {argument} entry: fill defaults + user override (found dynamically)
 const argCode = (await wall.execute({ action: 'search', limit: 200 })).items.find((i) => i.shape === 'arguments')?.code;
 expect('an arguments-shape entry exists', !!argCode);
